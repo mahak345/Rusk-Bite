@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RushBite - Food Delivery</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+  </style>
+</head>
+<body class="bg-white font-sans antialiased text-warm-black">
+
+  <!-- Header -->
+  <header class="flex items-center justify-between max-w-7xl mx-auto py-5 px-6 md:px-12">
+    <a href="#" class="flex items-center font-serif font-extrabold text-xl md:text-2xl text-green-800 select-none">
+      <span>Rush</span><span class="text-warm-yellow ml-1">Bite</span><svg xmlns="http://www.w3.org/2000/svg" fill="#faca2f" viewBox="0 0 24 24" stroke="#faca2f" stroke-width="1.5" class="ml-0.5 w-6 h-6"><path stroke-linecap="round" stroke-linejoin="round" d="M18 12H6m12 0l-3 3m3-3l-3-3"/></svg>
+    </a>
+    <nav class="hidden md:flex space-x-8 text-sm font-semibold text-gray-700">
+      <a href="#" class="text-warm-black border-b-2 border-warm-yellow pb-1">Home</a>
+      <a href="#">Menu</a>
+      <a href="#">About</a>
+      <a href="#">Subscription</a>
+      <a href="#">Help</a>
+    </nav>
+    <div class="hidden md:flex items-center space-x-6">
+      <button aria-label="View cart" class="relative text-green-800 hover:text-warm-yellow focus:outline-none focus:ring-2 focus:ring-warm-yellow rounded">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6" viewBox="0 0 24 24">
+          <path d="M3 3h2l1.68 8.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L21 6H6"></path>
+          <circle cx="9" cy="21" r="1"></circle>
+          <circle cx="20" cy="21" r="1"></circle>
+        </svg>
+      </button>
+      <button aria-label="Notifications" class="text-green-800 hover:text-warm-yellow focus:outline-none focus:ring-2 focus:ring-warm-yellow rounded">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6" viewBox="0 0 24 24">
+          <path d="M18 8a6 6 0 0 0-12 0c0 4-3 5-3 5h18s-3-1-3-5"></path>
+          <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+        </svg>
+      </button>
+      <button class="btn-yellow text-white font-semibold py-2 px-6 rounded-lg shadow hover:bg-yellow-500 focus:outline-none focus:ring-2 focus:ring-yellow-400" type="button" aria-label="Register">Register</button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden max-w-7xl mx-auto px-6 md:px-12 pt-12 md:pt-16 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+    <div class="max-w-lg">
+      <div class="flex items-center text-sm text-gray-400 space-x-2 mb-3 select-none">
+        <svg xmlns="http://www.w3.org/2000/svgz" class="w-5 h-5 text-warm-yellow" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21C16.97 21 21 16.97 21 12S16.97 3 12 3 3 7.03 3 12 7.03 21 12 21z"></path><path d="M12 7v5l3 3"></path></svg>
+        <span>Mangalore</span>
+      </div>
+      <h1 class="text-4xl md:text-5xl font-extrabold text-warm-black leading-tight mb-3 select-text">
+        Your Cravings, our<br />
+        <span class="text-warm-yellow">Command.</span>
+      </h1>
+      <p class="text-gray-700 mb-6 leading-relaxed max-w-md select-text">Savor the convenience of culinary magic! Browse, order, and relish - all in one seamless app</p>
+      <form class="mb-6 relative max-w-md">
+        <input type="search" placeholder="Search for food" aria-label="Search for food" class="w-full py-3 px-4 border border-gray-300 rounded-full text-gray-700 placeholder-gray-400 focus:outline-none focus:border-warm-yellow shadow-sm" />
+        <button type="submit" aria-label="Search" class="absolute top-1/2 right-3 -translate-y-1/2 bg-warm-yellow text-white rounded-full p-2 hover:bg-yellow-500 focus:outline-none focus:ring-2 focus:ring-yellow-400">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5" viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+      </form>
+      <div class="flex items-center space-x-2 text-sm font-semibold text-gray-700 select-none">
+        <div class="flex -space-x-2">
+          <img src="./images/Ellipse 10.png" alt="Happy customer with smile"/>
+          <img src="./images/Ellipse 11.svg" alt="Happy customer"/>
+          <img src="./images/Ellipse 12.svg" alt="Happy customer"/>
+        </div>
+        <span>Our Happy Customers</span>
+        <span class="text-yellow-400 font-extrabold flex items-center gap-1">
+          ★ 4.5 (1.2k reviews)
+        </span>
+      </div>
+    </div>
+    <div class="relative flex justify-center items-center select-none">
+      <img src="./images/right image.png" alt="Exploded view of burger with layers including sesame bun, sliced tomato, onion rings, lettuce, cheese, pickles, and beef patties with slight shadow on a bright creamy yellow background" class="max-w-full h-auto drop-shadow-lg z-10" onerror="this.style.display='none'" />
+      <svg class="absolute -bottom-12 -right-24 w-72 h-72 stroke-warm-yellow" fill="none" viewBox="0 0 200 200" aria-hidden="true">
+    
+      </svg>
+      <div class="absolute top-" style="user-select:none;">
+        Save upto 50%
+        <svg xmlns="http://www.w3.org/2000/svg">
+          <path d="M5 12h14M12 5l7 7-7 7"></path>
+        </svg>
+      </div>
+      <div class="absolute bottom-0 left-10 flex items-center gap-2 bg-yellow-100 rounded-full px-3 py-2 text-xs font-semibold text-green-700 select-none cursor-default">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-red-500" fill="currentColor" viewBox="0 0 24 24">
+          <path d="M12 21.35l-1..55 11.54L12 21.35z"/>
+        </svg>
+        People trust us
+      </div>
+    </div>
+  </section>
+
+  <section class="max-w-7xl mx-auto px-6 md:px-12 py-16 text-center">
+    <h2 class="text-2xl md:text-3xl font-extrabold text-warm-black mb-2 select-text">Exclusive Menu For You!</h2>
+    <p class="text-gray-600 mb-8 max-w-xl mx-auto select-text">
+      Experience the epitome of luxury dining with our exclusive menu, a carefully curated selection for our discerning patrons
+    </p>
+    <nav class="flex justify-center flex-wrap gap-4 text-sm font-semibold mb-10 select-none">
+      <button class="flex items-center gap-1 text-gray-600 hover:text-warm-yellow transition rounded-full px-4 py-2 whitespace-nowrap" aria-pressed="false" type="button">
+        <span>🍹</span> All foods
+      </button>
+      <button class="flex items-center " aria-pressed="true" type="button">
+        <span>🍕</span> Pizza
+      </button>
+      <button class="flex items-center" aria-pressed="false" type="button">
+        <span>🍔</span> Burgers
+      </button>
+      <button class="flex items-center" aria-pressed="false" type="button">
+        <span>🍜</span> Noodles
+      </button>
+      <button class="flex items-center" aria-pressed="false" type="button">
+        <span>🥪</span> Sandwiches
+      </button>
+      <button class="flex items-center" aria-pressed="false" type="button">
+        <span>🍗</span> Fried Chicken
+      </button>
+    </nav>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
+
+      <article class="bg-white rounded-xl shadow-md p-5 select-text flex flex-col items-center text-center">
+        <img src="./images/Image 87.svg" alt="Top view of Chicken cheese delight pizza showing cheese,"/>
+        <h3 class="font-semibold text-warm-black mb-1">Chicken cheese delight</h3>
+        <p class="text-xs text-gray-500 mb-4 leading-tight">
+          Pizza Dough • Pizza Sauce • Cheese • Chicken • Vegetables • Herbs and Spices • Olive Oil
+        </p>
+        <button class="btn-yellow rounded-full text-white px-6 py-2 shadow hover:bg-yellow-500" type="button" aria-label="Order Chicken cheese delight pizza now">Order Now</button>
+      </article>
+      <article class="bg-white rounded-xl shadow-md p-5 select-text flex flex-col items-center text-center">
+        <img src="./images/Image 88.svg" alt="Top view of vegetarian corn pizza with corn, mushrooms," />
+        <h3 class="font-semibold text-warm-black mb-1">Veg Corn pizza</h3>
+        <p class="text-xs text-gray-500 mb-4 leading-tight">
+          Pizza Dough • Pizza Sauce • Cheese • Chicken • Vegetables • Herbs and Spices • Olive Oil
+        </p>
+        <button class="btn-yellow rounded-full text-white px-6 py-2 shadow hover:bg-yellow-500" type="button" aria-label="Order Veg Corn pizza now">Order Now</button>
+      </article>
+      <article class="bg-white rounded-xl shadow-md p-5 select-text flex flex-col items-center text-center">
+        <img src="./images/Image 89.svg" alt="Top tomato sauce, mozzarella cheese, basil leaves" />
+        <h3 class="font-semibold text-warm-black mb-1">Margherita pizza</h3>
+        <p class="text-xs text-gray-500 mb-4 leading-tight">
+          Pizza Dough • Pizza Sauce • Cheese • Chicken • Vegetables • Herbs and Spices • Olive Oil
+        </p>
+        <button class="btn-yellow rounded-full text-white px-6 py-2 shadow hover:bg-yellow-500" type="button" aria-label="Order Margherita pizza now">Order Now</button>
+      </article>
+      <article class="bg-white rounded-xl shadow-md p-5 select-text flex flex-col items-center text-center">
+        <img src="./images/Image 90.svg" alt="Close-up onion, tomato and cheese" />
+        <h3 class="font-semibold text-warm-black mb-1">Chicken Tikka pizza</h3>
+        <p class="text-xs text-gray-500 mb-4 leading-tight">
+          Pizza Dough • Pizza Sauce • Cheese • Chicken • Vegetables • Herbs and Spices • Olive Oil
+        </p>
+        <button class="btn-yellow rounded-full text-white px-6 py-2 shadow hover:bg-yellow-500" type="button" aria-label="Order Chicken Tikka pizza now">Order Now</button>
+      </article>
+    </div>
+  </section>
+
+  <section class="bg-yellow-50 py-20 px-6 md:px-12 max-w-7xl mx-auto text-center select-text">
+    <p class="uppercase text-sm font-semibold text-gray-400 tracking-widest mb-3">WHAT WE <span class="text-warm-yellow">SERVE</span>.</p>
+    <h2 class="text-warm-black text-3xl md:text-4xl font-extrabold mb-4 max-w-2xl mx-auto">Your Favourite Food Delivery Partner</h2>
+    <p class="max-w-xl mx-auto mb-14 text-gray-700 leading-relaxed">
+      We offer a diverse and delectable selection of culinary delights through our online food ordering website,
+      ensuring a seamless and savory dining experience delivered right to your doorstep.
+    </p>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-12 max-w-5xl mx-auto">
+      <!-- Fastest Delivery -->
+      <div class="flex flex-col items-center space-y-3 max-w-xs mx-auto">
+        <img src="./images/images__1_-removebg-preview 1.png" alt="A delivery person wearing red helmety " 
+        <h3 class="font-semibold text-warm-black text-lg">Fastest Delivery.</h3>
+        <p class="text-sm text-gray-600 max-w-xs">Fulfilling your cravings with the fastest wheels in town</p>
+      </div>
+      <!-- Easy Ordering -->
+      <div class="flex flex-col items-center space-y-3 max-w-xs mx-auto">
+        <img src="./images/sharing-content-social-media_23-2148542375-removebg-preview 1.svg" alt="Illustration of a chef in white outfit holding a phone with a burger d him" 
+        <h3 class="font-semibold text-warm-black text-lg">Easy Ordering.</h3>
+        <p class="text-sm text-gray-600 max-w-xs">Easiest way to deliciousness. Order now with a breeze!</p>
+      </div>
+  
+      <div class="flex flex-col items-center space-y-3 max-w-xs mx-auto">
+        <img src="./images/hand-drawn-flat-design-people-eating-collection_23-2149208800-removebg-preview 1.svg" alt="Illustration of joyful chef holding a covered plate" />
+        <h3 class="font-semibold text-warm-black text-lg">Best Quality</h3>
+        <p class="text-sm text-gray-600 max-w-xs">Savor perfection with every bite where quality meets culinary artistry</p>
+      </div>
+    </div>
+  </section>
+
+   <!-- Mobile App Section -->
+        <section class="mobile-app container">
+            <div class="mobile-app-content">
+                <div class="mobile-app-phone-container">
+                    <img src="./images/iPhone 15 Pro Black Titanium Mockup Portrait 1.png" alt="Phone showing app interface" class="mobile-app-phone">
+                </div>
+                <div class="mobile-app-text">
+                    <h2 class="mobile-app-title">Download our Mobile App</h2>
+                    <p class="mobile-app-description">
+                        Order food from the comfort of your mobile device. Download our app from the app store and get amazing offers.
+                    </p>
+                    <div class="app-stores">
+                        <a href="#"><img src="https://placehold.co/150x50/333/fff?text=Google+Play" alt="Google Play Store" class="app-store-icon"></a>
+                        <a href="#"><img src="https://placehold.co/150x50/333/fff?text=App+Store" alt="Apple App Store" class="app-store-icon"></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+<footer class="footer">
+  <div class="footer-container">
+    <div class="footer-logo">
+      <h2>Rush<span>lite</span><span class="x">X</span></h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p>
+    </div>
+
+    <ul class="footer-links">
+      <li><a href="#">Campaigns</a></li>
+      <li><a href="#">Email Marketing</a></li>
+      <li><a href="#">Branding</a></li>
+      <li><a href="#">Offline</a></li>
+      <li><a href="#">Contact</a></li>
+      <li><a href="#">FAQs</a></li>
+    </ul>
+
+    <div class="footer-socials">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
